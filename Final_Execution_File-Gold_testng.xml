@@ -7,10 +7,10 @@
 
   <test thread-count="1" parallel="tests" name="Test">
     <classes>
-      <class name="Gold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest"/>
-      <class name="Gold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest"/>
-      <class name="Gold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest"/>
       <class name="Gold.One_RegisterAsProprietorBookingBuyingGoldCoinsFullWorkFlowTest"/>
+      <class name="Gold.Two_RegisterAsPvtLtdBookingBuyingGoldCoinsFullWorkFlowTest"/>
+      <class name="Gold.Three_RegisterAsLLpBookingBuyingGoldCoinsFullWorkFlowTest"/>
+      <class name="Gold.Four_RegisterAsLtdBookingBuyingGoldCoinsFullWorkFlowTest"/>
     </classes>
   </test> <!-- Test -->
 </suite> <!-- Suite -->
